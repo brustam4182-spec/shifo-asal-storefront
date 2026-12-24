@@ -1,0 +1,402 @@
+{
+  "brand": "SHIFO ASAL",
+  "market": "Angren",
+  "currency": "UZS",
+  "language_fields": [
+    "uz-Latn",
+    "ru"
+  ],
+  "source": "pchelka_price_list.xlsx",
+  "products": [
+    {
+      "id": 1,
+      "category_ru": "МЁД",
+      "name_ru": "Горный (свежий)",
+      "name_uz_draft": "Tog‘ asali (yangi)",
+      "unit": "1 кг",
+      "price_uzs": 170000,
+      "availability_source": "В наличии",
+      "needs_label_verification": false
+    },
+    {
+      "id": 2,
+      "category_ru": "МЁД",
+      "name_ru": "Цветочное-разнотравье",
+      "name_uz_draft": "Gul va turli o‘tlar asali",
+      "unit": "1 кг",
+      "price_uzs": 140000,
+      "availability_source": "В наличии",
+      "needs_label_verification": false
+    },
+    {
+      "id": 3,
+      "category_ru": "МЁД",
+      "name_ru": "Майский",
+      "name_uz_draft": "May asali",
+      "unit": "1 кг",
+      "price_uzs": 130000,
+      "availability_source": "В наличии",
+      "needs_label_verification": false
+    },
+    {
+      "id": 4,
+      "category_ru": "МЁД",
+      "name_ru": "Нежный (крем-мёд)",
+      "name_uz_draft": "Mayin asal (qaymoqsimon asal)",
+      "unit": "1 кг",
+      "price_uzs": 140000,
+      "availability_source": "В наличии",
+      "needs_label_verification": true
+    },
+    {
+      "id": 5,
+      "category_ru": "МЁД",
+      "name_ru": "Ак-Курай",
+      "name_uz_draft": "Oq quray asali (Ak-Kuray)",
+      "unit": "1 кг",
+      "price_uzs": 130000,
+      "availability_source": "В наличии",
+      "needs_label_verification": true
+    },
+    {
+      "id": 6,
+      "category_ru": "МЁД",
+      "name_ru": "Степной",
+      "name_uz_draft": "Dasht asali",
+      "unit": "1 кг",
+      "price_uzs": 110000,
+      "availability_source": "В наличии",
+      "needs_label_verification": false
+    },
+    {
+      "id": 7,
+      "category_ru": "РОССИЙСКИЙ МЁД",
+      "name_ru": "Липовый",
+      "name_uz_draft": "Jo‘ka asali",
+      "unit": "1 кг",
+      "price_uzs": 200000,
+      "availability_source": "В наличии",
+      "needs_label_verification": false
+    },
+    {
+      "id": 8,
+      "category_ru": "РОССИЙСКИЙ МЁД",
+      "name_ru": "Гречишный",
+      "name_uz_draft": "Grechixa asali",
+      "unit": "1 кг",
+      "price_uzs": 160000,
+      "availability_source": "В наличии",
+      "needs_label_verification": false
+    },
+    {
+      "id": 9,
+      "category_ru": "РОССИЙСКИЙ МЁД",
+      "name_ru": "Акация",
+      "name_uz_draft": "Akatsiya asali",
+      "unit": "1 кг",
+      "price_uzs": 300000,
+      "availability_source": "В наличии",
+      "needs_label_verification": false
+    },
+    {
+      "id": 10,
+      "category_ru": "РОССИЙСКИЙ МЁД",
+      "name_ru": "Разнотравье (донник, подсолнечник, рапс)",
+      "name_uz_draft": "Turli o‘tlar asali (donnik, kungaboqar, raps)",
+      "unit": "1 кг",
+      "price_uzs": 150000,
+      "availability_source": "В наличии",
+      "needs_label_verification": true
+    },
+    {
+      "id": 11,
+      "category_ru": "ПЧЕЛОПРОДУКТЫ",
+      "name_ru": "Перга",
+      "name_uz_draft": "Perga",
+      "unit": "100 гр",
+      "price_uzs": 85000,
+      "availability_source": "В наличии",
+      "needs_label_verification": true
+    },
+    {
+      "id": 12,
+      "category_ru": "ПЧЕЛОПРОДУКТЫ",
+      "name_ru": "Пыльца",
+      "name_uz_draft": "Gul changi",
+      "unit": "100 гр",
+      "price_uzs": 20000,
+      "availability_source": "В наличии",
+      "needs_label_verification": false
+    },
+    {
+      "id": 13,
+      "category_ru": "ПЧЕЛОПРОДУКТЫ",
+      "name_ru": "Соты",
+      "name_uz_draft": "Asalari uyasidagi mumkatak asal",
+      "unit": "1 кг",
+      "price_uzs": 170000,
+      "availability_source": "В наличии",
+      "needs_label_verification": true
+    },
+    {
+      "id": 14,
+      "category_ru": "ПЧЕЛОПРОДУКТЫ",
+      "name_ru": "Медовое мыло",
+      "name_uz_draft": "Asalli sovun",
+      "unit": "—",
+      "price_uzs": 25000,
+      "availability_source": "В наличии",
+      "needs_label_verification": true
+    },
+    {
+      "id": 15,
+      "category_ru": "ПЧЕЛОПРОДУКТЫ",
+      "name_ru": "Бальзам для губ",
+      "name_uz_draft": "Lab balzami",
+      "unit": "—",
+      "price_uzs": 40000,
+      "availability_source": "В наличии",
+      "needs_label_verification": true
+    },
+    {
+      "id": 16,
+      "category_ru": "ПЧЕЛОПРОДУКТЫ",
+      "name_ru": "Лист вощины",
+      "name_uz_draft": "Mumkatak uchun mumli asos varag‘i",
+      "unit": "—",
+      "price_uzs": 15000,
+      "availability_source": "В наличии",
+      "needs_label_verification": true
+    },
+    {
+      "id": 17,
+      "category_ru": "ПЧЕЛОПРОДУКТЫ",
+      "name_ru": "Маточное молочко",
+      "name_uz_draft": "Ona ari suti",
+      "unit": "—",
+      "price_uzs": 280000,
+      "availability_source": "В наличии",
+      "needs_label_verification": true
+    },
+    {
+      "id": 18,
+      "category_ru": "ПЧЕЛОПРОДУКТЫ",
+      "name_ru": "Воск",
+      "name_uz_draft": "Asalari mumi",
+      "unit": "100 гр",
+      "price_uzs": 20000,
+      "availability_source": "В наличии",
+      "needs_label_verification": false
+    },
+    {
+      "id": 19,
+      "category_ru": "ПЧЕЛОПРОДУКТЫ",
+      "name_ru": "Прополисная мазь",
+      "name_uz_draft": "Propolisli malham",
+      "unit": "20 гр",
+      "price_uzs": 35000,
+      "availability_source": "В наличии",
+      "needs_label_verification": true
+    },
+    {
+      "id": 20,
+      "category_ru": "ПЧЕЛОПРОДУКТЫ",
+      "name_ru": "Прополис (шарик)",
+      "name_uz_draft": "Propolis (sharcha)",
+      "unit": "10 гр",
+      "price_uzs": 35000,
+      "availability_source": "В наличии",
+      "needs_label_verification": false
+    },
+    {
+      "id": 21,
+      "category_ru": "МЁД С ДОБАВКАМИ",
+      "name_ru": "Мёд с облепихой",
+      "name_uz_draft": "Chakanda qo‘shilgan asal",
+      "unit": "1 кг",
+      "price_uzs": 150000,
+      "availability_source": "В наличии",
+      "needs_label_verification": false
+    },
+    {
+      "id": 22,
+      "category_ru": "МЁД С ДОБАВКАМИ",
+      "name_ru": "Мёд с апельсином и лимоном",
+      "name_uz_draft": "Apelsin va limon qo‘shilgan asal",
+      "unit": "1 кг",
+      "price_uzs": 150000,
+      "availability_source": "В наличии",
+      "needs_label_verification": false
+    },
+    {
+      "id": 23,
+      "category_ru": "МЁД С ДОБАВКАМИ",
+      "name_ru": "Мёд с клюквой",
+      "name_uz_draft": "Klyukva qo‘shilgan asal",
+      "unit": "1 кг",
+      "price_uzs": 140000,
+      "availability_source": "Нет в наличии",
+      "needs_label_verification": false
+    },
+    {
+      "id": 24,
+      "category_ru": "МЁД С ДОБАВКАМИ",
+      "name_ru": "Мёд со смородиной",
+      "name_uz_draft": "Qoraqat qo‘shilgan asal",
+      "unit": "1 кг",
+      "price_uzs": 140000,
+      "availability_source": "Нет в наличии",
+      "needs_label_verification": true
+    },
+    {
+      "id": 25,
+      "category_ru": "МЁД С ДОБАВКАМИ",
+      "name_ru": "Мёд с имбирем",
+      "name_uz_draft": "Zanjabil qo‘shilgan asal",
+      "unit": "1 кг",
+      "price_uzs": 130000,
+      "availability_source": "В наличии",
+      "needs_label_verification": false
+    },
+    {
+      "id": 26,
+      "category_ru": "МЁД С ДОБАВКАМИ",
+      "name_ru": "Мёд с тмином",
+      "name_uz_draft": "Zira qo‘shilgan asal",
+      "unit": "1 кг",
+      "price_uzs": 130000,
+      "availability_source": "В наличии",
+      "needs_label_verification": true
+    },
+    {
+      "id": 27,
+      "category_ru": "МЁД С ДОБАВКАМИ",
+      "name_ru": "Мёд с прополисом",
+      "name_uz_draft": "Propolis qo‘shilgan asal",
+      "unit": "1 кг",
+      "price_uzs": 130000,
+      "availability_source": "В наличии",
+      "needs_label_verification": false
+    },
+    {
+      "id": 28,
+      "category_ru": "МЁД С ДОБАВКАМИ",
+      "name_ru": "Мёд с куркумой",
+      "name_uz_draft": "Zarchava qo‘shilgan asal",
+      "unit": "1 кг",
+      "price_uzs": 130000,
+      "availability_source": "В наличии",
+      "needs_label_verification": false
+    },
+    {
+      "id": 29,
+      "category_ru": "НАСТОЙКИ",
+      "name_ru": "Прополис",
+      "name_uz_draft": "Propolis damlamasi",
+      "unit": "100 мл",
+      "price_uzs": 60000,
+      "availability_source": "В наличии",
+      "needs_label_verification": true
+    },
+    {
+      "id": 30,
+      "category_ru": "НАСТОЙКИ",
+      "name_ru": "Огневка",
+      "name_uz_draft": "Asalari parvonasi damlamasi (Ognevka)",
+      "unit": "100 мл",
+      "price_uzs": 60000,
+      "availability_source": "В наличии",
+      "needs_label_verification": true
+    },
+    {
+      "id": 31,
+      "category_ru": "НАСТОЙКИ",
+      "name_ru": "Подмор",
+      "name_uz_draft": "Asalari o‘limtigi damlamasi",
+      "unit": "100 мл",
+      "price_uzs": 55000,
+      "availability_source": "В наличии",
+      "needs_label_verification": true
+    },
+    {
+      "id": 32,
+      "category_ru": "НАСТОЙКИ",
+      "name_ru": "ПЖВМ",
+      "name_uz_draft": "PЖВМ (yorliqdagi nomi)",
+      "unit": "100 мл",
+      "price_uzs": 60000,
+      "availability_source": "В наличии",
+      "needs_label_verification": true
+    },
+    {
+      "id": 33,
+      "category_ru": "НОВИНКИ",
+      "name_ru": "Чай",
+      "name_uz_draft": "Choy",
+      "unit": "100 гр",
+      "price_uzs": 30000,
+      "availability_source": "В наличии",
+      "needs_label_verification": true
+    },
+    {
+      "id": 34,
+      "category_ru": "НОВИНКИ",
+      "name_ru": "Леденцы (прополисные)",
+      "name_uz_draft": "Propolisli pastilkalar",
+      "unit": "30–35 шт",
+      "price_uzs": 60000,
+      "availability_source": "В наличии",
+      "needs_label_verification": false
+    },
+    {
+      "id": 35,
+      "category_ru": "НОВИНКИ",
+      "name_ru": "Свечи из натурального воска",
+      "name_uz_draft": "Tabiiy mumdan sham",
+      "unit": "1 шт",
+      "price_uzs": 8000,
+      "availability_source": "В наличии",
+      "needs_label_verification": false
+    },
+    {
+      "id": 36,
+      "category_ru": "НОВИНКИ",
+      "name_ru": "Витаминная бомба",
+      "name_uz_draft": "Vitaminli aralashma",
+      "unit": "650 гр",
+      "price_uzs": 670000,
+      "availability_source": "Под заказ",
+      "needs_label_verification": true
+    },
+    {
+      "id": 37,
+      "category_ru": "НОВИНКИ",
+      "name_ru": "Паста Амосова 1 литр",
+      "name_uz_draft": "Amosov pastasi",
+      "unit": "1250 гр",
+      "price_uzs": 230000,
+      "availability_source": "В наличии",
+      "needs_label_verification": true
+    },
+    {
+      "id": 38,
+      "category_ru": "НОВИНКИ",
+      "name_ru": "Мёд Акациевый с сухофруктами и орешками",
+      "name_uz_draft": "Quritilgan mevalar va yong‘oqlar qo‘shilgan akatsiya asali",
+      "unit": "600 гр",
+      "price_uzs": 210000,
+      "availability_source": "В наличии",
+      "needs_label_verification": true
+    },
+    {
+      "id": 39,
+      "category_ru": "НОВИНКИ",
+      "name_ru": "Мёд Акациевый с сухофруктами и орешками",
+      "name_uz_draft": "Quritilgan mevalar va yong‘oqlar qo‘shilgan akatsiya asali",
+      "unit": "300 гр",
+      "price_uzs": 125000,
+      "availability_source": "В наличии",
+      "needs_label_verification": true
+    }
+  ]
+}
